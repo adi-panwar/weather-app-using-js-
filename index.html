@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather app</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <section
+      class="min-h-screen w-full overflow-x-hidden bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 flex items-center justify-center p-0 lg:p-6"
+    >
+    
+      <div
+        class="w-full max-w-6xl min-h-screen lg:min-h-[90vh] rounded-none lg:rounded-[40px] border border-white/10 bg-white/10 backdrop-blur-2xl shadow-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-2"
+      >
+        <div class="p-5 sm:p-8 lg:p-12 flex flex-col justify-between">
+          <div class="flex items-center justify-between gap-4">
+            <h1
+              class="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-wide"
+            >
+              Weather<span class="text-cyan-400">Now</span>
+            </h1>
+
+            <div
+              class="h-12 w-12 sm:h-14 sm:w-14 rounded-2xl bg-white/10 flex items-center justify-center text-2xl sm:text-3xl"
+            >
+              🌤️
+            </div>
+          </div>
+
+          <form class="mt-10 sm:mt-12">
+            <div
+              class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 bg-white/10 border border-white/10 rounded-2xl p-3"
+            >
+              <input
+                type="text"
+                placeholder="Search city..."
+                class="flex-1 bg-transparent outline-none text-white placeholder:text-gray-300 text-base sm:text-lg px-3 py-2"
+              />
+
+              <button
+                type="submit"
+                class="w-full sm:w-auto bg-cyan-400 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-400/30 transition-all duration-300 text-slate-900 font-bold px-6 py-3 rounded-xl cursor-pointer"
+              >
+                Search
+              </button>
+              
+            </div>
+          </form>
+
+          <div class="mt-12 sm:mt-16">
+            <h2 class="countryname text-gray-300 text-xl sm:text-2xl font-medium">
+              Country Name
+            </h2>
+            <h2 class="cityname text-gray-300 text-xl sm:text-2xl font-medium">
+              City Name
+            </h2>
+
+            <div class="flex items-center gap-4 sm:gap-6 mt-4 flex-wrap">
+              <h1
+                class="tempr text-white text-6xl sm:text-7xl md:text-9xl font-black"
+              >
+                0°
+              </h1>
+
+              <div class=" text-5xl sm:text-6xl md:text-7xl animate-pulse">
+                <img src="//cdn.weatherapi.com/weather/64x64/night/143.png" alt="">
+              </div>
+            </div>
+
+            <p class="Cloudy_Weather text-cyan-300 text-xl sm:text-2xl mt-4 font-semibold">
+              Cloudy Weather
+            </p>
+          </div>
+
+          
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+            
+            <div
+              class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 h-28 sm:h-32 flex flex-col justify-center"
+            >
+              <p class="  text-gray-300 text-sm">Humidity</p>
+              <h2 class=" humidity text-white text-2xl sm:text-3xl font-bold mt-2">
+                0%
+              </h2>
+            </div>
+
+            
+            <div
+              class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 h-28 sm:h-32 flex flex-col justify-center"
+            >
+              <p class="  text-gray-300 text-sm">Wind</p>
+              <h2 class="wind text-white text-2xl sm:text-2xl font-bold mt-2 ">
+                0km
+              </h2>
+            </div>
+
+            
+            <div
+              class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 h-28 sm:h-32 flex flex-col justify-center"
+            >
+              <p class="  text-gray-300 text-sm">Pressure</p>
+              <h2 class=" Pressure text-white text-2xl sm:text-2xl font-bold mt-2">
+                0 mb
+              </h2>
+            </div>
+
+            
+            <div
+              class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 h-28 sm:h-32 flex flex-col justify-center"
+            >
+              <p class="  text-gray-300 text-sm">Feels Like</p>
+              <h2 class="Feels_Like text-white text-2xl sm:text-3xl font-bold mt-2">
+                0°
+              </h2>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE --------------------------------- -->
+        <div
+          class="relative bg-white/5 border-t lg:border-t-0 lg:border-l border-white/10 p-5 sm:p-8 lg:p-12 flex flex-col"
+        >
+          
+          <div class="flex items-center justify-between">
+            <h2 class="text-white text-2xl sm:text-3xl font-bold">
+              Weekly Forecast
+            </h2>
+
+            <p class="text-gray-300 text-sm sm:text-base">4 Days</p>
+          </div>
+
+          
+          <div class="flex flex-col gap-4 mt-8 sm:mt-10">
+            <div class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:translate-x-1 hover:bg-white/15 transition-all duration-300">
+              <div>
+                <h3 class="day text-white text-lg sm:text-xl font-bold">day</h3>
+                <p class="weather text-gray-300 text-sm sm:text-base">weather</p>
+              </div>
+              <div class="text-3xl sm:text-4xl"><img src="//cdn.weatherapi.com/weather/64x64/night/143.png" alt="" class="icons"></div>
+              <h2 class="degree text-white text-xl sm:text-2xl font-bold">0°</h2>
+            </div>
+
+            <div class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:translate-x-1 hover:bg-white/15 transition-all duration-300">            
+              <div>
+                <h3 class="day text-white text-lg sm:text-xl font-bold">day</h3>
+                <p class="weather text-gray-300 text-sm sm:text-base">weather</p>
+              </div>
+              <div class="text-3xl sm:text-4xl"><img src="//cdn.weatherapi.com/weather/64x64/night/143.png" alt="" class="icons"></div>
+              <h2 class="degree text-white text-xl sm:text-2xl font-bold">0°</h2>
+            </div>
+
+            <div class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:translate-x-1 hover:bg-white/15 transition-all duration-300" >
+              <div>
+                <h3 class=" day text-white text-lg sm:text-xl font-bold"> day
+                </h3>
+                <p class="weather text-gray-300 text-sm sm:text-base">weather</p>
+              </div>
+              <div class="text-3xl sm:text-4xl"><img src="//cdn.weatherapi.com/weather/64x64/night/143.png" alt="" class="icons"></div>
+              <h2 class="degree text-white text-xl sm:text-2xl font-bold">0°</h2>
+            </div>
+
+            <div class="bg-white/10 border border-white/10 rounded-2xl p-4 sm:p-5 flex items-center justify-between gap-4 hover:translate-x-1 hover:bg-white/15 transition-all duration-300">
+              <div>
+                <h3 class=" day text-white text-lg sm:text-xl font-bold"> day
+                </h3>
+                <p class="weather text-gray-300 text-sm sm:text-base">weather</p>
+              </div>
+              <div class="text-3xl sm:text-4xl"><img src="//cdn.weatherapi.com/weather/64x64/night/143.png" alt="" class="icons"></div>
+              <h2 class="degree text-white text-xl sm:text-2xl font-bold">0°</h2>
+            </div>
+          </div>
+
+          <div
+            class="mt-8 rounded-2xl bg-gradient-to-r from-cyan-500 via-sky-500 to-blue-600 p-4 sm:p-5 flex flex-col justify-center shadow-lg"
+          >
+            <h2 class="text-white text-xl sm:text-2xl font-black">
+              Today's Highlight
+            </h2>
+
+            <p class="highlightText text-white/90 mt-2 text-sm sm:text-lg">
+              Perfect weather for outdoor activities 🌤️
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
