@@ -18,7 +18,7 @@ const icons = document.getElementsByClassName("icons")
 const weather = document.getElementsByClassName("weather")
 
 
-// let api = https://api.weatherapi.com/v1/current.json?key=1f555cd8a486477f85e85444261305&q=indore&aqi=yes
+
 
 
 const accesWeather = async (e) => {
